@@ -1,8 +1,0 @@
-HOW TO RUN — 165-753-palika-citizen-service-brain (share ZIP: sabai bhitra chha)
-Mac/Linux:  unzip, folder kholnus, ./run.sh   (wa ./165-753-palika-citizen-service-brain.run.sh)
-Windows:    run.bat double-click
-Any:        python3 165-753-palika-citizen-service-brain.py
-Guide:      python3 165-753-palika-citizen-service-brain.py --guide   |   GUIDE.md hernus
-Test:       python3 -m unittest discover -s tests -v
-Python 3 matra, internet/pip chahidaina. Demo core ho; real use lai approved real data (government lai approval/security audit/infra pani).
-Related book chapter inside: book-chapter/ (Front Matter — Cover, Credit and Table of Contents)
